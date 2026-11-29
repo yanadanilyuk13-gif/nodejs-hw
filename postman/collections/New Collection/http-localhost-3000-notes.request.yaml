@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:3000/notes
+description: ""
+url: http://localhost:3000/notes
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Test MongoDB\",\r
+
+    \  \"content\": \"Testing POST request in Postman\",\r
+
+    \  \"tag\": \"Todo\"\r
+
+    }"
+order: 1000
