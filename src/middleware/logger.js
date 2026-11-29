@@ -1,6 +1,6 @@
 import pino from 'pino-http';
 
-const logger = pino({
+export const logger = pino({
   level: 'info',
   transport: {
     target: 'pino-pretty',
@@ -8,12 +8,8 @@ const logger = pino({
       colorize: true,
       translateTime: 'HH:MM:ss',
       ignore: 'pid,hostname',
-      messageFormat:
-        '{req.method} {req.url} {res.statusCode} - {responseTime}ms',
+      messageFormat: '{req.method} {req.url} {res.statusCode} - {responseTime}ms',
       hideObject: true,
     },
   },
 });
-
-export default logger;
-

@@ -3,7 +3,7 @@ import cors from 'cors';
 import 'dotenv/config';
 
 import { connectMongoDB } from './db/connectMongoDB.js';
-import logger from './middleware/logger.js';
+import { logger } from './middleware/logger.js';
 import { errorHandler } from './middleware/errorHandler.js';
 import { notFoundHandler } from './middleware/notFoundHandler.js';
 import notesRoutes from './routes/notesRoutes.js';
