@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import 'dotenv/config';
+import { errors } from 'celebrate';
 
 import { connectMongoDB } from './db/connectMongoDB.js';
 import { logger } from './middleware/logger.js';
@@ -22,6 +23,9 @@ app.use(notesRoutes);
 
 // 404 - Route not found
 app.use(notFoundHandler);
+
+// Celebrate validation errors
+app.use(errors());
 
 // 500 - Error handler
 app.use(errorHandler);
